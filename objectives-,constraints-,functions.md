@@ -1,3 +1,6 @@
+# Problem statement
+Design a pick and place painting machine which will work on electricity and which is easy to handle and it should be programmed within a time . The product should be prepared within a cost of Rs 3000 and within the time limit of month and weight should not exceed 3kilograms
+
 # List of objectives 
 1.Portable 
 2.Lightweight
