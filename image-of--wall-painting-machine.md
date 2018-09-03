@@ -1,0 +1,1 @@
+![image of wall painting machine](https://3.imimg.com/data3/LN/JT/MY-6374205/paint-zoom-machine-painting-machine-250x250.jpg)
