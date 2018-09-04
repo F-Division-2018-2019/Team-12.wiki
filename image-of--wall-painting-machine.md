@@ -1,1 +1,9 @@
-![image of wall painting machine](https://3.imimg.com/data3/LN/JT/MY-6374205/paint-zoom-machine-painting-machine-250x250.jpg)
+Priority among various objectives is set trough a technique called pair -wise comparison chart( PCC)
+
+|Goals         |safety|Cost efficient|User friendly|power| speednesS|Score|
+|--------------|------|--------------|-------------|-----|----------|-----|
+|Safety        |  *** |       1      |    1        |  1  |        1 |   4 |
+|Cost efficient| 0    |     ***      |    0        |  1  |       0  |   1 |
+|User friendly |   0  |    1         |      ***    |  1  |     1    |   3 |
+|power         |   0  |       0      |    0        | **  |    1     |  1   |
+|speedness     |   0  |         0    |     0       |   0     |    ***   |   0  |
