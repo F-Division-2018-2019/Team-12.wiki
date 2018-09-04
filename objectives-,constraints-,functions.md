@@ -12,7 +12,6 @@ Design a pick and place painting machine which will work on electricity and whic
 # Constraints
 |1.It should ready within 2 months                  |
 |---------------------------------------------------|
-
 |2.It should cost less then Rs 3000                 |
 |3.The weight of the machine should be less than 2kg|
 
