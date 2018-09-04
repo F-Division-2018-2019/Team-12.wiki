@@ -1,6 +1,8 @@
 # Introduction
 Wall painting machine is a painting technique where a device sprays a coating (paint) trough the air on to a surface the most common types employ compressed gas usually air to atomize and direct the paint particles.The primary aim of the project is to design , develop and impliment automatic wall painting machines which helps to achieve low cost painting equipment. despite the advance in robotics machine and its wide spreading application ,interior wallpainting as shared little in reseach activities the painting chemical can cuase hazardous to the human and hand rissing makes it boring time and effort consuming. when construction workers and robots are properly integrated in building tasks ,the whole construction process can be better managed and savings in human labor and timing are obtained as a consiquence .[1]
 ![](http://g02.s.alicdn.com/kf/HT1WUvuFLRXXXagOFbXb/220762203/HT1WUvuFLRXXXagOFbXb.jpg)
+  
+
 
 
 # Problem statement
