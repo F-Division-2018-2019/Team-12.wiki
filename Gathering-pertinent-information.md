@@ -3,8 +3,27 @@ Wall painting machine is a painting technique where a device sprays a coating (p
 ![](http://g02.s.alicdn.com/kf/HT1WUvuFLRXXXagOFbXb/220762203/HT1WUvuFLRXXXagOFbXb.jpg)
 
 ![](https://5.imimg.com/data5/JM/DT/MY-7438455/cnc-painting-machine-500x500.jpg)
+The construction of the automatic wall painting consists of two main parts they are
 
-  
+|1.Mobile platform|
+|-----------------|
+|Frame stand      |
+|Wheel            |
+|Dc motor         |
+|Battery          |
+|Control unit     |
+
+
+
+|# 2.Spray gun mount|
+|-------------------|
+|IR sensor          |
+|Soleniod valve     |
+|Sprocket           |
+|Flow control valve |
+|Spray gun          |
+
+
 # Working principles
 The process occurs when paint is applied to an object through the use of an air pressurized spray gun . the air gun as a nozzle , paint basin and air compreser when the traigger is pressed the paint mixes with the compressed air stream and is released in a fine spray
 
