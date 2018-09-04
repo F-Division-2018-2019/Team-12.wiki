@@ -1,0 +1,1 @@
+![](https://5.imimg.com/data5/SL/MN/MY-6743397/spray-painting-machine-500x500.png)
