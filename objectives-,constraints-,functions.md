@@ -18,5 +18,6 @@ Design a pick and place painting machine which will work on electricity and whic
 
 
 # Functions
-1.Machine should alert end of task
-2.process should be fast
+|1.Machine should alert end of task|
+|----------------------------------|
+|2.process should be fast          |
