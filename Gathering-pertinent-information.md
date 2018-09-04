@@ -3,7 +3,7 @@ Wall painting machine is a painting technique where a device sprays a coating (p
 ![](http://g02.s.alicdn.com/kf/HT1WUvuFLRXXXagOFbXb/220762203/HT1WUvuFLRXXXagOFbXb.jpg)
 
 ![](https://5.imimg.com/data5/JM/DT/MY-7438455/cnc-painting-machine-500x500.jpg)
-The construction of the automatic wall painting consists of two main parts they are
+# The construction of the automatic wall painting consists of two main parts they are
 
 |1.Mobile platform|
 |-----------------|
