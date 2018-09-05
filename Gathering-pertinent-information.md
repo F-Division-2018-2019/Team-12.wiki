@@ -67,6 +67,11 @@ Wheel is used for the movement of the machine.
 
 ![](https://images-na.ssl-images-amazon.com/images/I/91xVOnMVbfL._SX425_.jpg)
 
+# 7]GI Sheets
+
+Galvanized iron sheets are steel sheets which basically coated with zinc and it protect the steel corrosive attack in most atmospheres acting as continuous and lasting shield between steel and the atmosphere
+
+![](https://5.imimg.com/data5/YM/PB/MY-4160305/gi-sheet-500x500.jpg)
 
 
 # Working principles
