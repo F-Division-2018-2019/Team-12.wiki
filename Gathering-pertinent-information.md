@@ -20,35 +20,43 @@ Wall painting machine is a painting technique where a device sprays a coating (p
 
 # Main parts of wall painting machine
 
-1]DC Motor
+# 1]DC Motor
+
+DC motors are parts of the electric motors using DC power as energy source.This device transform electrical energy in to mechanical energy
+
 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3dDk7AkDq-94KBQyf17FvSdPvCq2DRyXvgANUXNOU-SEh0xq7)
 
-2]Battery
+# 2]Battery
 
+In order to provide supply to the controller unit battery is used.
 
 ![](https://www.thebatteryshop.co.uk/ekmps/shops/thebatteryshop/images/l35-115-yuasa-leisure-battery-12v-115ah-3209-p.jpg)
 
-3]IR Sensor
+# 3]IR Sensor
 
+IR sensor is the typical light source being used in the sensor for robot to detect opaque object
 
 ![](http://img.dxcdn.com/productimages/sku_436279_1.jpg)
 
 
-4]Control unit
+# 4]Control unit
 
+The controler unit is used to control the DC motors and the movement of the spray gun fitted on the conveyor  belt
 
 ![](http://img.archiexpo.com/images_ae/photo-g/18-3955371.jpg)
 
-5]Spary Gun
+# 5]Spary Gun
 
+Spary gun is used to spary the paint
 
 ![](https://images.homedepot-static.com/productImages/8f400d00-031a-411f-a406-82535fe46eee/svn/speedway-pneumatic-paint-sprayers-50180-64_1000.jpg)
 
 
-6]Wheel
+# 6]Wheel
 
+Wheel is used for the movement of the machine.
 
 ![](https://images-na.ssl-images-amazon.com/images/I/91xVOnMVbfL._SX425_.jpg)
 
