@@ -9,24 +9,23 @@ Wall painting machine is a painting technique where a device sprays a coating (p
 ![](https://5.imimg.com/data5/JM/DT/MY-7438455/cnc-painting-machine-500x500.jpg)
 # Main parts of wall painting machine
 
+1]DC Motor
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3dDk7AkDq-94KBQyf17FvSdPvCq2DRyXvgANUXNOU-SEh0xq7)
 
-|1.Mobile platform|
-|-----------------|
-|Frame stand      |
-|Wheel            |
-|Dc motor         |
-|Battery          |
-|Control unit     |
+2]Battery
+![](https://www.thebatteryshop.co.uk/ekmps/shops/thebatteryshop/images/l35-115-yuasa-leisure-battery-12v-115ah-3209-p.jpg)
 
+3]IR Sensor
+![](http://img.dxcdn.com/productimages/sku_436279_1.jpg)
+4]Control unit
+![](http://img.archiexpo.com/images_ae/photo-g/18-3955371.jpg)
 
+5]Spary Gun
+![](https://images.homedepot-static.com/productImages/8f400d00-031a-411f-a406-82535fe46eee/svn/speedway-pneumatic-paint-sprayers-50180-64_1000.jpg)
 
-|# 2.Spray gun mount|
-|-------------------|
-|IR sensor          |
-|Soleniod valve     |
-|Sprocket           |
-|Flow control valve |
-|Spray gun          |
+6]Wheel
+![](https://images-na.ssl-images-amazon.com/images/I/91xVOnMVbfL._SX425_.jpg)
+
 
 
 # Working principles
