@@ -73,6 +73,12 @@ Galvanized iron sheets are steel sheets which basically coated with zinc and it 
 
 ![](https://5.imimg.com/data5/YM/PB/MY-4160305/gi-sheet-500x500.jpg)
 
+# 8] Frame stand
+
+The frame stand is the steel screwed in such a way that it can carry the whole equipment. The steels are screwed strongly in workshop
+
+![](http://www.rroij.com/articles-images/IJIRSET-644-g016.gif)
+
 
 # Working principles
 The process occurs when paint is applied to an object through the use of an air pressurized spray gun . the air gun as a nozzle , paint basin and air compreser when the traigger is pressed the paint mixes with the compressed air stream and is released in a fine spray
