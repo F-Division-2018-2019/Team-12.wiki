@@ -28,8 +28,7 @@ Wall painting machine is a painting technique where a device sprays a coating (p
 The process occurs when paint is applied to an object through the use of an air pressurized spray gun . the air gun as a nozzle , paint basin and air compreser when the traigger is pressed the paint mixes with the compressed air stream and is released in a fine spray
 
 
-# Problem statement
-Design a pick and place painting machine which will work on electricity and which is easy to handle and it should be programmed within a time . The product should be prepared within a cost of Rs 3000 and within the time limit of month and weight should not exceed 3kilograms
+
 
 # List of objectives 
 |1.Portable                 |
