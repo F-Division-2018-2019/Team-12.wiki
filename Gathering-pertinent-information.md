@@ -23,6 +23,7 @@ Wall painting machine is a painting technique where a device sprays a coating (p
 5]Spary Gun
 ![](https://images.homedepot-static.com/productImages/8f400d00-031a-411f-a406-82535fe46eee/svn/speedway-pneumatic-paint-sprayers-50180-64_1000.jpg)
 
+
 6]Wheel
 ![](https://images-na.ssl-images-amazon.com/images/I/91xVOnMVbfL._SX425_.jpg)
 
