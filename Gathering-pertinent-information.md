@@ -95,10 +95,14 @@ can be automatically omitted while painting[2]
 
 amezon.com
 
+www.robotshop.com
+
 wall painting machine parts
 
 you tube
 
+
+www.sciencedaily.com
 
 
 # COST ESTIMATION
