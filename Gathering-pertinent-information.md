@@ -83,6 +83,20 @@ The frame stand is the steel screwed in such a way that it can carry the whole e
 # Working principles
 The process occurs when paint is applied to an object through the use of an air pressurized spray gun . the air gun as a nozzle , paint basin and air compreser when the traigger is pressed the paint mixes with the compressed air stream and is released in a fine spray
 
+# COST ESTIMATION
+
+ 
+No|PARTS|COST|
+---|-----|----|
+1  |Wheels|400|
+2|DC Motors|350|
+3|IR Sensors|270|
+4|Battery|300
+5|control unit|1000|
+6|spray gun |200|
+7|GI Sheets|200|
+8|Frame stand|280|
+  |    |total|3000|
 
 
 # Refrence
