@@ -9,6 +9,8 @@ Wall painting machine is a painting technique where a device sprays a coating (p
 ![](https://5.imimg.com/data5/JM/DT/MY-7438455/cnc-painting-machine-500x500.jpg)
 
 *SOLUTION
+
+
 Wall painting machine is the solution
 
 # Main parts of wall painting machine
