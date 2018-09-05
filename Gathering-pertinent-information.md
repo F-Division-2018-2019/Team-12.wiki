@@ -81,7 +81,15 @@ The frame stand is the steel screwed in such a way that it can carry the whole e
 
 
 # Working principles
-The process occurs when paint is applied to an object through the use of an air pressurized spray gun . the air gun as a nozzle , paint basin and air compreser when the traigger is pressed the paint mixes with the compressed air stream and is released in a fine spray
+The process occurs when paint is applied to an object through the use of an air pressurized spray gun . the air gun as a nozzle , paint basin and air compreser when the traigger is pressed the paint mixes with the compressed air stream and is released in a fine spray.Automatically paint the wall of given dimension has been designed and implemented. The approach uses IR
+transmitter and IR receiver to detect the presence of wall. The microcontroller unit to control the movement of the DC
+motor. The robot eliminates the hazards caused due to the painting chemicals to the human painters such as eye and
+respiratory system problems and also the nature of painting procedure that requires repeated work and hand rising
+makes it boring, time and effort consuming. The robot is cost effective, reduces work force for human workers, reduces
+time consumption. The pitfall of the project is that the robot continues painting even after the end of the wall hence it
+can be overcomed by adding some indicating objects such as buzzers. In the future the painting robot can be enhanced
+by using image processing in order to scan the objects and obstacles that are present in the wall so that those objects
+can be automatically omitted while painting[2]
 
 # COST ESTIMATION
 
@@ -101,7 +109,9 @@ No|PARTS|COST|
 
 # Refrence
 
-1]Spary painting robot ppt
+[1]Spary painting robot ppt
+
+[2]www.rroij.com
 
 https://i.ebayimg.com/images/i/232249346593-0-1/s-l1000.jpg
 
