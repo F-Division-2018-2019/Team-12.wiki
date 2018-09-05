@@ -69,6 +69,8 @@ The process occurs when paint is applied to an object through the use of an air 
 
 # Refrence
 
+1]Spary painting robot ppt
+
 https://i.ebayimg.com/images/i/232249346593-0-1/s-l1000.jpg
 
 http://cdn.shopify.com/s/files/1/1007/2144/products/PH-Small-DC-Motor-6-volt_grande.jpg?v=1491033563
