@@ -43,7 +43,7 @@ Design a pick and place painting machine which will work on electricity and whic
 
 
 
-Priority among various objectives is set trough a technique called pair -wise comparison chart( PCC)
+# Priority among various objectives is set trough a technique called pair -wise comparison chart( PCC)
 
 |Goals         |safety|Cost efficient|User friendly|power| speednesS|Score|
 |--------------|------|--------------|-------------|-----|----------|-----|
