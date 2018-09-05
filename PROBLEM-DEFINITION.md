@@ -54,4 +54,15 @@ Design a pick and place painting machine which will work on electricity and whic
 |speedness     |   0  |         0    |     0       |   0     |    ***   |   0  |
 
 
+PROBLEM DEFINATION VERSION 1.1
+
+ "Design automatic wall painting machine which should be effective and safe.It should be worked simultaneously and used by the workers" 
+
+PROBLEM DEFINATION VERSION 1.2
+
+  "Design automatic wall painting machine which should effective and safe.Cost of machine should be 3000 rupees and weight of the machine should not exceed 3 kg and length of the machine should be 1o meters"
+
+PROBLEM DEFINATION VERSION 1.3
+
+  "Design automatic wall painting machine which should be effective and safe.Cost of machine should be 3000 rupees and weight of the machine should not exceed 3 kg and length of the machine should be 1o meters.It should be work efficiently in less duration.It shoud be user friendly"
 
