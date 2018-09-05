@@ -91,6 +91,16 @@ can be overcomed by adding some indicating objects such as buzzers. In the futur
 by using image processing in order to scan the objects and obstacles that are present in the wall so that those objects
 can be automatically omitted while painting[2]
 
+# DIY
+
+amezon.com
+
+wall painting machine parts
+
+you tube
+
+
+
 # COST ESTIMATION
 
  
