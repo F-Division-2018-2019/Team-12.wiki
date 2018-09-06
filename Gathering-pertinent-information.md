@@ -140,7 +140,6 @@ www.robotshop.com
 
 wall painting machine parts
 
-you tube
 
 www.ijirset.com
 
