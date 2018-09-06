@@ -4,22 +4,47 @@ Wall painting machine is a painting technique where a device sprays a coating (p
 ## # WALL PAINTING MACHINE
 
 
-**fig 1**
 
-![](http://g02.s.alicdn.com/kf/HT1WUvuFLRXXXagOFbXb/220762203/HT1WUvuFLRXXXagOFbXb.jpg)
 
-**fig 2**
+![](https://i.ytimg.com/vi/Rz8SENb2o0s/hqdefault.jpg)
+
+                                           Fig.1.[2]
+
 
 ![](https://i.ytimg.com/vi/fhXouaUAiZ8/maxresdefault.jpg)
 
-**fig 3**
+                                           Fig.2.[3]
+ 
 
-![](https://4.imimg.com/data4/HH/XD/MY-7551667/spray-painting-machine-500x500.jpg)
 
-**fig 4**
+![](https://3c1703fe8d.site.internapcdn.net/newman/gfx/news/hires/2017/outobotaninn.jpg)
+
+
+                                            Fig.3.[4]
+
+
+
 
 ![](https://5.imimg.com/data5/JM/DT/MY-7438455/cnc-painting-machine-500x500.jpg)
 
+                                            Fig.4.[5]
+
+
+![](https://i.ytimg.com/vi/Fl8E1-ihZcA/hqdefault.jpg)
+
+                                            Fig.5.[6]
+
+![](https://www.straitstimes.com/sites/default/files/image_2.jpg)
+
+                                            Fig.6.[7]
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST3cuzKlhlk3D75LPOYurJyKZlst69T3jp79wgoBAhsuOQ0Gu1)
+
+                                            Fig.7.[8]
+
+![](https://i.ytimg.com/vi/WZyqM3lOZHA/hqdefault.jpg)
+
+                                            Fig.8.[9]
 
 
 
@@ -35,17 +60,23 @@ DC motors are parts of the electric motors using DC power as energy source.This 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3dDk7AkDq-94KBQyf17FvSdPvCq2DRyXvgANUXNOU-SEh0xq7)
 
+                                         Fig.9.[10]
+
 # 2]Battery
 
 In order to provide supply to the controller unit battery is used.
 
 ![](https://www.thebatteryshop.co.uk/ekmps/shops/thebatteryshop/images/l35-115-yuasa-leisure-battery-12v-115ah-3209-p.jpg)
 
+                                        Fig.10.[11]
+
 # 3]IR Sensor
 
 IR sensor is the typical light source being used in the sensor for robot to detect opaque object
 
 ![](http://img.dxcdn.com/productimages/sku_436279_1.jpg)
+
+                                        Fig.11.[12]
 
 
 # 4]Control unit
@@ -54,11 +85,15 @@ The controler unit is used to control the DC motors and the movement of the spra
 
 ![](http://img.archiexpo.com/images_ae/photo-g/18-3955371.jpg)
 
+                                        Fig.12.[13]
+
 # 5]Spary Gun
 
 Spary gun is used to spary the paint
 
 ![](https://images.homedepot-static.com/productImages/8f400d00-031a-411f-a406-82535fe46eee/svn/speedway-pneumatic-paint-sprayers-50180-64_1000.jpg)
+
+                                        Fig.13.[14]
 
 
 # 6]Wheel
@@ -67,17 +102,23 @@ Wheel is used for the movement of the machine.
 
 ![](https://images-na.ssl-images-amazon.com/images/I/91xVOnMVbfL._SX425_.jpg)
 
+                                      Fig.14.[15]
+
 # 7]GI Sheets
 
 Galvanized iron sheets are steel sheets which basically coated with zinc and it protect the steel corrosive attack in most atmospheres acting as continuous and lasting shield between steel and the atmosphere
 
 ![](https://5.imimg.com/data5/YM/PB/MY-4160305/gi-sheet-500x500.jpg)
 
+                                       Fig.15.[16]
+
 # 8] Frame stand
 
 The frame stand is the steel screwed in such a way that it can carry the whole equipment. The steels are screwed strongly in workshop
 
 ![](http://www.rroij.com/articles-images/IJIRSET-644-g016.gif)
+
+                                      Fig.16.[17]
 
 
 # Working principles
