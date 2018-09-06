@@ -6,14 +6,14 @@ Design a pick and place painting machine which will work on electricity and whic
  |1.How would be the machine ?                               |   yes     |           |         |it should be Lightweight    |
  |2.Whether it should be portable or stationary?             |    yes    |           |         |It should be portable       |
  |3.Should it contain brush or spray?                        |   yes     |           |         |it should have Spray        |
- |4.What safety measures should be taken?                    |     yes   |           |         |it should Not be harmful    |
+ |4.What  type of different paint to be painted                    |       |     yes       |         | Oil paint,water colour,pastel colour painting|
  |5.Weather the machine should work automatically or manually|   yes     |           |         |it should work automatically|
- |6.What other features are excepted?                        |   yes     |           |         |Efficiency of the machine   |
- |7.How much power it consumes?                              |  yes      |           |         |Less power                  |
+ |6.What other features are excepted?                        |        |           |  yes       |Cleaning the wall before painting|
+ |7.What is the energy source?                              |  yes      |           |         |  Battery                  |
  |8.By what type do u want this product?                     |           |  yes      |         |Within 3 month              |
  |9.AT what cost do u want?                                  |           |  yes      |         |About Rs 3000               |
  |10.What would be the maximum weight of the machine?        |           |  yes      |         |About 3kg                   |
- |11.How fast is the process?                                |           |           |   yes   |24 sq feet in 15min         |
+ |11.What must be the height of the wall?                               |   yes        |           |      | 8 feet          |
  |12.what should be the texture of the wall?                 |           |           |  yes    |It should be smooth         |
  |
 
