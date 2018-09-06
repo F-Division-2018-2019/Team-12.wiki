@@ -167,7 +167,6 @@ No|PARTS|COST|
 
 [1]Spary painting robot ppt
 
-[2]www.rroij.com
 
 	
 [2] ![](https://i.ytimg.com/vi/Rz8SENb2o0s/hqdefault.jpg
@@ -193,6 +192,9 @@ No|PARTS|COST|
 [12] ![](http://img.dxcdn.com/productimages/sku_436279_1.jpg
 
 [13] ![](http://img.archiexpo.com/images_ae/photo-g/18-3955371.jpg
+
+[14]www.rroij.com
+
 
 
 
