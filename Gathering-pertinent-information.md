@@ -169,23 +169,32 @@ No|PARTS|COST|
 
 [2]www.rroij.com
 
-https://i.ebayimg.com/images/i/232249346593-0-1/s-l1000.jpg
-
-http://cdn.shopify.com/s/files/1/1007/2144/products/PH-Small-DC-Motor-6-volt_grande.jpg?v=1491033563
-
-https://images.homedepot-static.com/productImages/c95b0030-c85f-4ca6-a3d0-273fecc334d1/svn/campbell-hausfeld-pneumatic-paint-sprayers-dh420000av-64_1000.jpg
-
-http://img.archiexpo.com/images_ae/photo-g/18-3955371.jpg
-
-http://www.affele.com/586-large_default/ir-sensor-tcrt5000l.jpg
-
-https://i.ytimg.com/vi/fhXouaUAiZ8/maxresdefault.jpg
-
-https://images-na.ssl-images-amazon.com/images/I/41Ex7LGX1sL.jpg
-
-http://www.rroij.com/articles-images/IJIRSET-644-g014.gif
-
 	
+[2] ![](https://i.ytimg.com/vi/Rz8SENb2o0s/hqdefault.jpg
+
+[3] ![](https://i.ytimg.com/vi/fhXouaUAiZ8/maxresdefault.jpg
+
+  [4]  ![](https://3c1703fe8d.site.internapcdn.net/newman/gfx/news/hires/2017/outobotaninn.jpg
+
+[5] ![](https://5.imimg.com/data5/JM/DT/MY-7438455/cnc-painting-machine-500x500.jpg
+
+[6] ![](https://i.ytimg.com/vi/Fl8E1-ihZcA/hqdefault.jpg
+
+[7] ![](https://www.straitstimes.com/sites/default/files/image_2.jpg
+
+[8] ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST3cuzKlhlk3D75LPOYurJyKZlst69T3jp79wgoBAhsuOQ0Gu1
+
+[9] ![](https://i.ytimg.com/vi/WZyqM3lOZHA/hqdefault.jpg
+
+[10] ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3dDk7AkDq-94KBQyf17FvSdPvCq2DRyXvgANUXNOU-SEh0xq7
+
+[11] ![](https://www.thebatteryshop.co.uk/ekmps/shops/thebatteryshop/images/l35-115-yuasa-leisure-battery-12v-115ah-3209-p.jpg
+
+[12] ![](http://img.dxcdn.com/productimages/sku_436279_1.jpg
+
+[13] ![](http://img.archiexpo.com/images_ae/photo-g/18-3955371.jpg
+
+
 
 
 
