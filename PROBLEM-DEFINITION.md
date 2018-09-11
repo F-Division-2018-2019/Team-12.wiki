@@ -67,3 +67,21 @@ PROBLEM DEFINATION VERSION 1.3
 
   "Design automatic wall painting machine which should be effective and safe.Cost of machine should be 3000 rupees and weight of the machine should not exceed 3 kg and length of the machine should be 1o meters.It should be work efficiently in less duration.It shoud be user friendly"
 
+|Function| Mean1| Mean2| Mean3|Mean4|
+|--------|------|------|------|-----|
+|stores the paint|box|paint tank|thick plastic bag|within the roller|
+|Displaying the option|vioce|poster|display|button|
+|Accepting theinput|voice|keypad|button|bluetooth|
+|cleaning the wall|cellular sponge|water|brush|clothes|
+|painting|spray|brush|roller|  |
+|movement of the machine|belt|chain|||
+|alerting after the paint|buzzer|LED|LCD|sensor| 
+
+
+|USER|MACHINE|
+|----|-------|
+|Input the paint|*stores the paint  *display the option 1)clean 2)clean and paint|
+|Select the option|*accept the input*1)machine cleans the wall 2)shows the option of design|
+|select the design|*machine starts painting*alerting after the end of the paint|
+                 
+                 
