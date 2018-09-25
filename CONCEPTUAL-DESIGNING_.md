@@ -4,13 +4,13 @@
 
 |USER|MACHINE|
 |----|-------|
-|Input the paint|*stores the paint 
-|  | *display the option 
-| |1)clean    2)clean and paint|
-|Select the option|*Accept the input*
-| |1)machine cleans the wall 
-| |2)shows the option of design|
-|select the design|*machine starts painting*
+|Input the paint|*Stores the paint 
+|  | *Display the option 
+| |1)Clean    2)Clean and paint|
+|Select the option|Accept the input
+| |1)Machine cleans the wall 
+| |2)Shows the option of design|
+|select the design|Machine starts painting
 | |Alerting after the end of the paint|
                  
                  
