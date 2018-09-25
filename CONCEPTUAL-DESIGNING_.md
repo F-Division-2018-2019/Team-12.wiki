@@ -13,6 +13,9 @@
 |select the design|Machine starts painting
 | |Alerting after the end of the paint|
                  
+
+
+
                  
 
 
