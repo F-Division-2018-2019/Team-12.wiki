@@ -1,4 +1,7 @@
 
+ #  USE - CASE
+
+
 |USER|MACHINE|
 |----|-------|
 |Input the paint|*stores the paint  *display the option 1)clean 2)clean and paint|
@@ -6,6 +9,10 @@
 |select the design|*machine starts painting*alerting after the end of the paint|
                  
                  
+
+
+
+#  MORPHOLOGICAL CHART
 
 
 
