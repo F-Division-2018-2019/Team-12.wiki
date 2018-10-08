@@ -133,11 +133,11 @@ The frame stand is the steel screwed in such a way that it can carry the whole e
 ||Brush|
 ||Roller| Information collected by various sources
 
-|Mechanism|
-|---------------------|
-|Chain maechanism|
-|Spray mechanism|
-|Scisor Lift mechanism|
+|Mechanism|image|
+|---------------------|--------------|
+|Chain maechanism|![](https://3.bp.blogspot.com/-EGyaVvpUXHM/VuUfxF2MKjI/AAAAAAAAEPY/7N0Cx95U9U8zN3GRnWE-GIedL8O-ZR0Kg/s1600/drive%2Bmechanism.jpg)|
+|Spray mechanism|![](http://deltasprayers.com/wp-content/uploads/2017/05/img.png)|
+|Scisor Lift mechanism|![](https://www.picclickimg.com/00/s/NzQ1WDc1MA==/z/iXMAAOSwmfhX62qv/$/Lift-Tables-59-x-59-Aluminum-Micro-Lift-_1.jpg)|
 
 
 
