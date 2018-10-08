@@ -121,6 +121,32 @@ The frame stand is the steel screwed in such a way that it can carry the whole e
                                       Fig.16.[17]
 
 
+                      Information collected by various sources
+
+|Electronic parts used|mechanical parts used|
+|---------------------|---------------------|
+|DC motor|spraygun|
+|Battery|Wheel|
+|IR sensor|GI sheet|
+|Control unit|Framestand|
+||sprocket|
+||Brush|
+||Roller| Information collected by various sources
+
+|Mechanism|
+|---------------------|
+|Chain maechanism|
+|Spray mechanism|
+|Scisor Lift mechanism|
+
+
+
+
+
+
+
+
+
 # Working principles
 The process occurs when paint is applied to an object through the use of an air pressurized spray gun . the air gun as a nozzle , paint basin and air compreser when the traigger is pressed the paint mixes with the compressed air stream and is released in a fine spray.Automatically paint the wall of given dimension has been designed and implemented. The approach uses IR
 transmitter and IR receiver to detect the presence of wall. The microcontroller unit to control the movement of the DC
