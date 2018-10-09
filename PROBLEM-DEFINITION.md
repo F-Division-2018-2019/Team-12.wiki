@@ -61,9 +61,9 @@ PROBLEM DEFINITION VERSION 1.1
 
 PROBLEM DEFINITION VERSION 1.2
 
-  "Design automatic wall painting machine which should effective and safe.Cost of machine should be 3000 rupees and weight of the machine should not exceed 3 kg and length of the machine should be 10 meters"
+  "Design automatic wall painting machine which should safe.Cost of machine should be 3000 rupees and weight of the machine should not exceed 3 kg and length of the machine should be 10 meters"
 
 PROBLEM DEFINITION VERSION 1.3
 
-  "Design automatic wall painting machine which should be effective and safe.Cost of machine should be 3000 rupees and weight of the machine should not exceed 3 kg and length of the machine should be 10 meters.It should be work efficiently in less duration.It should be user friendly"
+  "Design automatic wall painting machine which should be safe.Cost of machine should be 3000 rupees and weight of the machine should not exceed 3 kg and length of the machine should be 10 meters.It should be work efficiently in less duration.It should be user friendly"
 
