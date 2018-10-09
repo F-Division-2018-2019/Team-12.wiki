@@ -57,7 +57,7 @@ Design a pick and place painting machine which will work on electricity and whic
 
 PROBLEM DEFINITION VERSION 1.1
 
- "Design automatic wall painting machine which should be effective and safe.It should be worked simultaneously and used by the workers" 
+ "Design automatic wall painting machine which should be safe.It should be worked simultaneously and used by the workers" 
 
 PROBLEM DEFINITION VERSION 1.2
 
