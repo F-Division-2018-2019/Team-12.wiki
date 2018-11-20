@@ -1,3 +1,62 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+Assign weightage for the stated objectives
+
+
+
+
+|Objectives |weightage |
+|-----------|----------|
+|safety|9|
+|easy of use|8|
+|portability|7|
+|use of standard parts|6|
+|cost|5|
+
+
+
+
+PUGH CHART
+
+
+|Objectives|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
+|----------|-------------|-------------|-------------|-------------|
+|safety|+|datum|-|+|
+|easy of use|++|datum|-|-|
+|portability|++|datum|+|+|
+|use of standard parts|+|datum|+|+|
+|cost|+|datum|-|+|
+|+ score|+50||13|27|
+|-score|0||-22|-8|
+|total|50||-9|19|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 |Design idea No|Objectives|Score given|justification|
 |--------------|----------|-----------|-------------|
 |1|safety|9|this  model is very safe to use becuase roller is easy to paint and less probability of getting harm|
