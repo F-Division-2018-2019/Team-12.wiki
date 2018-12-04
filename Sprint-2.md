@@ -6,4 +6,5 @@
 |1|Foam sheet|-|Length 30Cm,width 10Cm|1|Cutting|
 |2|L clamp(2)|Steel|-|4|-|
 |3|M4 (Nuts and bolts)|Steel|4mm|16|-|
+|4|Chain|Iron| Length 25Cm Width 6Cm|1|-|
 
