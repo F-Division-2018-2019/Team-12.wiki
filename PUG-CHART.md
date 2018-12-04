@@ -5,6 +5,10 @@ Design 1
 
 
 
+Design 2
+
+
+![image](https://user-images.githubusercontent.com/42735561/49430139-43598a80-f7d0-11e8-87a8-c3721782c9f4.png)
 
 
 
