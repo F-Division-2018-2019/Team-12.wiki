@@ -1,0 +1,9 @@
+### Bill of materials
+
+
+|SI.NO|Name of material|Material with which the parts is made up of|Description about part|Quality requied|Fabricating  process|
+|---|------|-------------------|------------------------------------------------|-------------------------|---|
+|1|Foam sheet|-|Length 30Cm,width 10Cm|1|Cutting|
+|2|L clamp(2)|Steel|-|4|-|
+|3|M4 (Nuts and bolts)|Steel|4mm|16|-|
+
