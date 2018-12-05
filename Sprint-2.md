@@ -1,4 +1,8 @@
+![](https://user-images.githubusercontent.com/42736082/49507734-10ce9100-f8a7-11e8-9da6-015fa4edd8c3.PNG)
+
+
 ### Bill of materials
+
 
 
 |SI.NO|Name of material|Material with which the parts is made up of|Description about part|Quality requied|Fabricating  process|
