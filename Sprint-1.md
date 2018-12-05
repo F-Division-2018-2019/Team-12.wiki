@@ -12,3 +12,12 @@
 |3|Nut and bolt|Steel|M3 50mm,M3 15mm|2,8|-|
 |4|D C Motor|Metal|30 rpm|2|-|
 
+
+
+
+
+## 3D Model
+
+
+![image](https://user-images.githubusercontent.com/42735561/49497629-e244bc00-f88e-11e8-9694-1a7dc9011b41.png)
+
