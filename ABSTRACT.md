@@ -1,8 +1,12 @@
 # TEAM MEMBERS
 
 1] Adarsha.S.Shiragur(603)
+
 2] Amit.G.Rawal(604)
+
 3] Deepa.D.Rathod(609)
+
+
 3] Malatesh.M.Havanur(628)
 
 # F Divison team 12
@@ -18,15 +22,21 @@ Wall painting machine is a painting technique where a device sprays a coating (p
 # APPLICATIONS
 
 1] It is used to paint interior and exterior wall.
+
 2] It helps to achieve low cost painting equipment.
+
 3] It helps for accomplishing painting hardware.
+
 4] It helps for floor painting.
 
 # ADVANTAGES
 
 1] It reduces human effort.
+
 2] It reduces time of painting.
+
 3] Reduces the labour cost.
+
 4] It helps for better spray finish.
 
 
