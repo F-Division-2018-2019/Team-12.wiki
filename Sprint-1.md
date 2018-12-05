@@ -24,6 +24,12 @@
 
 
 
+
+## Circuit Diagram
+
+
+
+
 ![image](https://user-images.githubusercontent.com/42735561/49510961-cf8eaf00-f8af-11e8-8e4f-793fe263b6d1.png)
 
 
