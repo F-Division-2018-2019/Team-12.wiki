@@ -5,7 +5,7 @@
 3] Deepa.D.Rathod(609)
 3] Malatesh.M.Havanur(628)
 
-# F Divison team 12_
+# F Divison team 12
 
 # Problem statement
   
